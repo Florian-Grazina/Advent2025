@@ -19,6 +19,27 @@ namespace Day09
 
         public override long SolvePart2()
         {
+            //IEnumerable<Tile> tilesCoords = _input.Select(line => new Tile(line));
+            //long highestX = tilesCoords.Max(t => t.X) + 1;
+            //long highestY = tilesCoords.Max(t => t.Y) + 1;
+
+            //char[,] map = new char[highestX, highestY];
+
+            //for (int y = 0; y < map.GetLength(1); y++)
+            //{
+            //    for (int x = 0; x < map.GetLength(0); x++)
+            //    {
+            //        map[x, y] = '.';
+            //    }
+            //}
+
+            //foreach (Tile tile in tilesCoords)
+            //{
+            //    map[tile.X, tile.Y] = 'X';
+            //}
+
+            //Helper.PrintMap(map);
+
             return 0;
         }
 
@@ -39,7 +60,7 @@ namespace Day09
 
         private IEnumerable<long> GetResults(Tile[] tilesCoords)
         {
-            foreach(Tile tile in tilesCoords)
+            foreach (Tile tile in tilesCoords)
                 yield return tile.GetHighestResult(tilesCoords);
         }
 

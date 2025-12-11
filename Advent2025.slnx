@@ -9,5 +9,6 @@
   <Project Path="Day07/Day07.csproj" Id="a17d120c-1860-45a8-9e4c-be725a68e691" />
   <Project Path="Day08/Day08.csproj" Id="cbf27277-bd92-409c-99ab-c6e9cd715508" />
   <Project Path="Day09/Day09.csproj" Id="226f5c03-e099-455c-b351-78d8b3e7dc34" />
+  <Project Path="Day10/Day10.csproj" Id="1047e6b2-f22a-46de-8ac1-0f79bd1dae8f" />
   <Project Path="Solver/Solver.csproj" />
 </Solution>
