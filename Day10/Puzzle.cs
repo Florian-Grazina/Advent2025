@@ -6,17 +6,26 @@ namespace Day10
     {
         public override long SolvePart1()
         {
-            List<Machine> machine = [];
+            int result = 0;
 
             foreach(string line in _input)
-                machine.Add(new Machine(line));
+                result += new Machine(line).GetNumberOfPress();
 
-            return 0;
+            return result;
         }
 
         public override long SolvePart2()
         {
-            return 0;
+            int result = 0;
+            int index = 1;
+
+            foreach (string line in _input)
+            {
+                Console.WriteLine($"machine nb {index++} / {_input.Count()}");
+                result += new Machine(line).GetNumerOfPressVoltage();
+            }
+
+            return result;
         }
     }
 }
